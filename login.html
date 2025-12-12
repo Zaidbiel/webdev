@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>TechBytes - Login</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+  <div class="nav-left">
+    <img src="https://cybrient.com/dist/img/brands/techbyte.png" class="logo" alt="logo">
+    <span class="site-name">TechBytes</span>
+  </div>
+  <div class="nav-right">
+    <a href="index.html">Home</a>
+    <a href="signup.html">Sign Up</a>
+    <a href="blog.html" class="protected-link">Blog Lists</a>
+    <a href="about.html" class="protected-link">About</a>
+  </div>
+</nav>
+<div class="container">
+  <h1>Login</h1>
+  <div class="card" style="max-width:400px;margin:auto;">
+    <form id="loginForm" novalidate>
+      <label>Email:</label>
+      <input id="loginEmail" type="email" placeholder="you@example.com">
+      <div id="loginEmailError" class="error"></div>
+      <label>Password:</label>
+      <input id="loginPass" type="password" placeholder="Your password">
+      <div id="loginPassError" class="error"></div>
+      <div style="text-align:center;margin-top:10px;"><button type="submit">Login</button></div>
+      <div id="loginGeneral" style="color:#ff4d4d;text-align:center;margin-top:8px;font-size:14px;"></div>
+      <div style="text-align:center;margin-top:8px;font-size:14px;">or <a href="signup.html" style="color:#60a5fa;text-decoration:none;">create an account</a></div>
+    </form>
+  </div>
+</div>
+<footer>© 2025 TechBytes Educational Blog</footer>
+<script src="js.js"></script>
+</body>
+</html>

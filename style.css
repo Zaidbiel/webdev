@@ -1,0 +1,111 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #0f172a;
+    color: white;
+    scroll-behavior: smooth;
+}
+nav {
+    background: #1e293b;
+    border-bottom: 1px solid #334155;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 25px;
+}
+.nav-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.logo {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+}
+.site-name {
+    font-size: 22px;
+    font-weight: bold;
+    color: #60a5fa;
+}
+.nav-right a {
+    margin-left: 20px;
+}
+nav a {
+    color: #60a5fa;
+    text-decoration: none;
+    padding: 12px 18px;
+    font-size: 18px;
+    font-weight: bold;
+}
+nav a:hover {
+    background: #334155;
+    border-radius: 5px;
+    color: white;
+}
+.container {
+    width: 80%;
+    margin: auto;
+    padding: 50px 20px;
+    max-width: 800px;
+    min-height: 80vh;
+    border-bottom: 1px solid #1e293b;
+}
+h1, h2 { color: #60a5fa; text-align: center; }
+.card {
+    background: #1e293b;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 10px;
+    border: 1px solid #334155;
+    box-shadow: 0px 4px 6px rgba(0,0,0,0.5);
+}
+button {
+    background: #60a5fa;
+    color: black;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    font-weight: bold;
+    margin-top: 10px;
+    font-size: 16px;
+}
+button:hover { background: #3b82f6; }
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 5px 0 15px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    box-sizing: border-box; 
+    font-family: Arial, sans-serif;
+}
+.error { color: #ff4d4d; font-size: 14px; }
+.tag {
+    background: #334155;
+    color: #60a5fa;
+    padding: 5px 10px;
+    border-radius: 15px;
+    font-size: 12px;
+    margin-right: 5px;
+}
+footer {
+    background: #1e293b;
+    color: #aaa;
+    padding: 20px;
+    text-align: center;
+    border-top: 1px solid #334155;
+}
+@media (max-width: 600px) {
+    nav {
+        flex-direction: column;
+        gap: 10px;
+    }
+    .nav-right a {
+        margin-left: 0;
+    }
+}

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>TechBytes - Article 1</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+  <div class="nav-left">
+    <img src="https://cybrient.com/dist/img/brands/techbyte.png" class="logo" alt="logo">
+    <span class="site-name">TechBytes</span>
+  </div>
+  <div class="nav-right">
+    <a href="index.html">Home</a>
+    <a href="signup.html">Sign Up</a>
+    <a href="blog.html" class="protected-link">Blog Lists</a>
+    <a href="about.html" class="protected-link">About</a>
+    <a href="#" onclick="strictSignOut();return false;" class="logout-btn">Logout</a>
+  </div>
+</nav>
+<div class="container">
+  <a href="blog.html" style="color:#ccc;text-decoration:none;">← Back to Blog</a>
+  <div class="card">
+    <h1>Sanchar Saathi: Security or Spyware?</h1>
+    <hr style="border-color:#334155;">
+    <p>The Department of Telecommunications (DoT) recently launched ‘Sanchar Saathi’… but instead of just being praised as a safety portal, it has sparked a wave of suspicion — with many people asking if it’s quietly becoming a government-controlled surveillance tool.
+
+Officially, Sanchar Saathi helps citizens check unauthorized SIMs, block stolen phones, and trace devices through their IMEI. But critics argue that the system’s capabilities raise red flags:
+
+It centralizes IMEI control — meaning a device can be remotely disabled with a single request.
+
+It links every SIM card to verified personal identity, creating a detailed database of user activity.
+
+It gives telecom providers and authorities unprecedented visibility into who owns which number, and how many.
+
+Any large identity-based tracking system creates opportunities for monitoring, profiling, or misuse if oversight is weak.
+
+The government calls it a consumer-protection initiative, not spyware, and states that it only acts when users themselves file a request. But critics counter that surveillance rarely starts openly — it begins with infrastructure that could be used in ways never originally advertised.
+
+So the controversy isn’t about what Sanchar Saathi is today. It’s about what it enables tomorrow.</p>
+  </div>
+  <div class="card">
+    <h3>Comments</h3>
+    <textarea id="commentBox" placeholder="REVIEWS PLEASE!" rows="3"></textarea>
+    <button id="postCommentBtn" type="button">Publish</button>
+    <div id="commentList" style="margin-top:20px;text-align:left;"></div>
+  </div>
+</div>
+<footer>© 2025 TechBytes Educational Blog</footer>
+<script src="js.js"></script>
+</body>
+</html>

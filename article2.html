@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>TechBytes - Article 2</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+  <div class="nav-left">
+    <img src="https://cybrient.com/dist/img/brands/techbyte.png" class="logo" alt="logo">
+    <span class="site-name">TechBytes</span>
+  </div>
+  <div class="nav-right">
+    <a href="index.html">Home</a>
+    <a href="signup.html">Sign Up</a>
+    <a href="blog.html" class="protected-link">Blog Lists</a>
+    <a href="about.html" class="protected-link">About</a>
+    <a href="#" onclick="strictSignOut();return false;" class="logout-btn">Logout</a>
+  </div>
+</nav>
+<div class="container">
+  <a href="blog.html" style="color:#ccc;text-decoration:none;">← Back to Blog</a>
+  <div class="card">
+    <h1>Modern JS is much easier. Use 'let' and 'const' instead of var</h1>
+    <hr style="border-color:#334155;">
+    <p>Modern JS is much easier. Use ‘let’ and ‘const’ instead of var… but that’s exactly where the controversy begins.
+
+On the surface, ES6 looks like a blessing — new keywords, cleaner syntax, safer scoping. But some developers argue that the sudden push to abandon var entirely feels less like an improvement and more like a quiet rewrite of how JavaScript behaves, controlled by a handful of committee decisions and browser giants.
+
+So yeah, “Modern JS is easier.” But the real question people are asking is: Easier for whom?</p>
+  </div>
+  <div class="card">
+    <h3>Comments</h3>
+    <textarea id="commentBox" placeholder="REVIEWS PLEASE!" rows="3"></textarea>
+    <button id="postCommentBtn" type="button">Publish</button>
+    <div id="commentList" style="margin-top:20px;text-align:left;"></div>
+  </div>
+</div>
+<footer>© 2025 TechBytes Educational Blog</footer>
+<script src="js.js"></script>
+</body>
+</html>
